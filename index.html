@@ -1,0 +1,1401 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenwood Public Library</title>
+    <link rel="stylesheet" href="output.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!--  -->
+  </head>
+  <body
+    class="bg-[#faf9f6] font-sans text-stone-900 antialiased selection:bg-stone-900 selection:text-[#faf9f6]"
+  >
+    <!-- ===================================================================== -->
+    <!-- 1. NAVIGATION SECTION (MINIMAL STICKY NAVBAR)                         -->
+    <!-- ===================================================================== -->
+    <header
+      class="sticky top-0 z-50 w-full border-b border-stone-200/80 bg-[#faf9f6]/40 backdrop-blur-md"
+    >
+      <nav
+        class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4"
+        aria-label="Primary Navigation"
+      >
+        <!-- Logo & Open Sat Badge -->
+        <a href="#" class="flex items-center gap-3 focus:outline-none">
+          <span
+            class="font-serif text-2xl font-medium tracking-tight text-stone-900"
+          >
+            Greenwood
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-medium uppercase tracking-wider text-emerald-800"
+          >
+            <span
+              class="h-1.5 w-1.5 rounded-full bg-emerald-600 animate-pulse"
+            ></span>
+            Open Sat
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links with Animated Pseudo-Element Underlines -->
+        <ul class="hidden items-center gap-8 md:flex">
+          <li>
+            <a
+              href="#sections"
+              class="relative py-1 text-sm font-medium text-stone-600 transition-colors duration-200 hover:text-stone-900 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 after:bg-stone-900 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Sections
+            </a>
+          </li>
+          <li>
+            <a
+              href="#gallery"
+              class="relative py-1 text-sm font-medium text-stone-600 transition-colors duration-200 hover:text-stone-900 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 after:bg-stone-900 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Gallery
+            </a>
+          </li>
+          <li>
+            <a
+              href="#membership"
+              class="relative py-1 text-sm font-medium text-stone-600 transition-colors duration-200 hover:text-stone-900 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 after:bg-stone-900 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Membership
+            </a>
+          </li>
+          <li>
+            <a
+              href="#events"
+              class="relative py-1 text-sm font-medium text-stone-600 transition-colors duration-200 hover:text-stone-900 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 after:bg-stone-900 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Events
+            </a>
+          </li>
+        </ul>
+
+        <!-- Visit Us Pill Button with Color Inversion on Hover -->
+        <a
+          href="#visit"
+          class="rounded-full border border-stone-900 bg-stone-900 px-5 py-2 text-sm font-medium text-stone-50 transition-colors duration-300 hover:bg-transparent hover:text-stone-900"
+        >
+          Visit Us
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =================================================================== -->
+      <!-- 2. HERO SECTION (EDITORIAL LAYOUT)                                  -->
+      <!-- =================================================================== -->
+      <section class="pt-16 pb-20 lg:pt-8 lg:pb-28">
+        <div class="mx-auto max-w-7xl px-6">
+          <div data-aos="fade-in" class="max-w-4xl">
+            <p data-aos="fade-up"
+              class="opacity-0 animate-fade-up text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+            >
+              Greenwood Public Library &middot; Est. 1984
+            </p>
+
+            <h1 data-aos="fade-in"
+              class="mt-5 opacity-0 animate-fade-up-1 font-serif text-5xl font-light leading-[1.08] tracking-tight text-stone-900 sm:text-6xl lg:text-7xl"
+            >
+              A quiet sanctuary for stories, study, and shared discovery.
+            </h1>
+
+            <p data-aos="fade-up"
+              class="mt-6 max-w-2xl opacity-0 animate-fade-up-2 delay-200 text-base leading-relaxed text-stone-600 sm:text-lg"
+            >
+              Sunlit reading rooms, curated archival collections, and open civic
+              spaces designed for unhurried thinking in the heart of Portland.
+            </p>
+
+            <!-- Dual CTA Buttons -->
+            <div data-aos="fade-in"
+              class="mt-10 flex flex-wrap items-center gap-4 opacity-0 animate-fade-up-3"
+            >
+              <a
+                href="#sections"
+                class="rounded-full border border-stone-900 bg-stone-900 px-7 py-3.5 text-sm font-medium text-stone-50 transition-colors duration-300 hover:bg-stone-800"
+              >
+                Explore Collection
+              </a>
+              <a
+                href="#membership"
+                class="rounded-full border border-stone-900 bg-transparent px-7 py-3.5 text-sm font-medium text-stone-900 transition-colors duration-300 hover:bg-stone-900 hover:text-stone-50"
+              >
+                Join Free
+              </a>
+            </div>
+          </div>
+
+          <!-- Large Feature Image with Smooth Hover Scale -->
+          <div data-aos="fade-up"
+            class="mt-14 overflow-hidden rounded-2xl border border-stone-200/80 bg-stone-200 aspect-[16/10] lg:aspect-[21/9]"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=2000&q=80"
+              alt="Sunlit grand reading room inside Greenwood Public Library"
+              onerror="
+                this.onerror = null;
+                this.src =
+                  'https://placehold.co/1800x800/292524/faf9f6?text=Greenwood+Grand+Reading+Room';
+              "
+              class="h-full w-full object-cover transition-transform duration-700 ease-out hover:scale-105"
+            />
+          </div>
+
+          <!-- 4-Column Stats Row -->
+          <div data-aos="fade-in"
+            class="mt-14 grid grid-cols-2 gap-8 border-t border-stone-200 pt-10 md:grid-cols-4"
+          >
+            <div>
+              <p
+                class="font-serif text-3xl font-light tracking-tight text-stone-900 sm:text-4xl"
+              >
+                12,000+
+              </p>
+              <p
+                class="mt-1.5 text-xs font-medium uppercase tracking-widest text-stone-500"
+              >
+                Books
+              </p>
+            </div>
+            <div>
+              <p
+                class="font-serif text-3xl font-light tracking-tight text-stone-900 sm:text-4xl"
+              >
+                40+
+              </p>
+              <p
+                class="mt-1.5 text-xs font-medium uppercase tracking-widest text-stone-500"
+              >
+                Years
+              </p>
+            </div>
+            <div>
+              <p
+                class="font-serif text-3xl font-light tracking-tight text-stone-900 sm:text-4xl"
+              >
+                Free Wi-Fi
+              </p>
+              <p
+                class="mt-1.5 text-xs font-medium uppercase tracking-widest text-stone-500"
+              >
+                Fiber Access
+              </p>
+            </div>
+            <div>
+              <p
+                class="font-serif text-3xl font-light tracking-tight text-stone-900 sm:text-4xl"
+              >
+                6
+              </p>
+              <p
+                class="mt-1.5 text-xs font-medium uppercase tracking-widest text-stone-500"
+              >
+                Sections
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 3. SECTIONS (INTERACTIVE 2-COLUMN GRID LAYOUT)                      -->
+      <!-- =================================================================== -->
+      <section
+        id="sections"
+        class="scroll-mt-24 border-t border-stone-200/80 py-20 lg:py-20"
+      >
+        <div class="mx-auto max-w-7xl px-6">
+          <div data-aos="fade-up"
+            class="flex flex-col justify-between gap-4 md:flex-row md:items-end"
+          >
+            <div>
+              <p
+                class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+              >
+                01 / Curated Wings
+              </p>
+              <h2
+                class="mt-3 font-serif text-4xl font-light tracking-tight text-stone-900 sm:text-5xl"
+              >
+                Explore Our Sections
+              </h2>
+            </div>
+            <p class="max-w-md text-sm leading-relaxed text-stone-600">
+              Six distinct collections arranged across two tranquil floors,
+              thoughtfully cataloged for browsing and deep research.
+            </p>
+          </div>
+
+          <div data-aos="fade-in" class="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2">
+            <!-- Card 1: Fiction & Literature -->
+            <article data-aos="fade-up"
+              class="group rounded-2xl border border-stone-200/90 bg-white/70 p-8 transition-all duration-300 hover:border-emerald-200 hover:bg-emerald-50"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-mono text-xs uppercase tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-emerald-700"
+                  >01 &middot; Floor 2</span
+                >
+                <span
+                  class="text-sm text-stone-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-emerald-800"
+                  >&rarr;</span
+                >
+              </div>
+              <h3
+                class="mt-5 font-serif text-2xl font-normal text-stone-900 transition-colors duration-300 group-hover:text-emerald-950"
+              >
+                Fiction &amp; Literature
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-emerald-900/80"
+              >
+                Contemporary novels, world literature in translation, poetry
+                chapbooks, and classic hardbound editions.
+              </p>
+            </article>
+
+            <!-- Card 2: Children's Corner -->
+            <article data-aos="fade-in"
+              class="group rounded-2xl border border-stone-200/90 bg-white/70 p-8 transition-all duration-300 hover:border-amber-200 hover:bg-amber-50"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-mono text-xs uppercase tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-amber-700"
+                  >02 &middot; Ground Floor</span
+                >
+                <span
+                  class="text-sm text-stone-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-amber-800"
+                  >&rarr;</span
+                >
+              </div>
+              <h3
+                class="mt-5 font-serif text-2xl font-normal text-stone-900 transition-colors duration-300 group-hover:text-amber-950"
+              >
+                Children&rsquo;s Corner
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-amber-900/80"
+              >
+                Illustrated picture books, early readers, tactile storytelling
+                nooks, and weekend family reading circles.
+              </p>
+            </article>
+
+            <!-- Card 3: Science & Nature -->
+            <article data-aos="fade-up"
+              class="group rounded-2xl border border-stone-200/90 bg-white/70 p-8 transition-all duration-300 hover:border-sky-200 hover:bg-sky-50"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-mono text-xs uppercase tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-sky-700"
+                  >03 &middot; East Wing</span
+                >
+                <span
+                  class="text-sm text-stone-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-sky-800"
+                  >&rarr;</span
+                >
+              </div>
+              <h3
+                class="mt-5 font-serif text-2xl font-normal text-stone-900 transition-colors duration-300 group-hover:text-sky-950"
+              >
+                Science &amp; Nature
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-sky-900/80"
+              >
+                Pacific Northwest botany, astronomy, climate studies, field
+                guides, and peer-reviewed science periodicals.
+              </p>
+            </article>
+
+            <!-- Card 4: History & Archives -->
+            <article data-aos="fade-in"
+              class="group rounded-2xl border border-stone-200/90 bg-white/70 p-8 transition-all duration-300 hover:border-rose-200 hover:bg-rose-50"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-mono text-xs uppercase tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-rose-700"
+                  >04 &middot; Floor 1</span
+                >
+                <span
+                  class="text-sm text-stone-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-rose-800"
+                  >&rarr;</span
+                >
+              </div>
+              <h3
+                class="mt-5 font-serif text-2xl font-normal text-stone-900 transition-colors duration-300 group-hover:text-rose-950"
+              >
+                History &amp; Archives
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-rose-900/80"
+              >
+                Regional oral histories, historic cartography, rare civic
+                manuscripts, and climate-controlled reference folios.
+              </p>
+            </article>
+
+            <!-- Card 5: Art & Architecture -->
+            <article data-aos="fade-up"
+              class="group rounded-2xl border border-stone-200/90 bg-white/70 p-8 transition-all duration-300 hover:border-violet-200 hover:bg-violet-50"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-mono text-xs uppercase tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-violet-700"
+                  >05 &middot; West Mezzanine</span
+                >
+                <span
+                  class="text-sm text-stone-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-violet-800"
+                  >&rarr;</span
+                >
+              </div>
+              <h3
+                class="mt-5 font-serif text-2xl font-normal text-stone-900 transition-colors duration-300 group-hover:text-violet-950"
+              >
+                Art &amp; Architecture
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-violet-900/80"
+              >
+                Large-format photography monographs, typographic specimens,
+                industrial design, and architectural blueprints.
+              </p>
+            </article>
+
+            <!-- Card 6: Digital & Audio -->
+            <article data-aos="fade-in"
+              class="group rounded-2xl border border-stone-200/90 bg-white/70 p-8 transition-all duration-300 hover:border-teal-200 hover:bg-teal-50"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-mono text-xs uppercase tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-teal-700"
+                  >06 &middot; Media Suite</span
+                >
+                <span
+                  class="text-sm text-stone-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-teal-800"
+                  >&rarr;</span
+                >
+              </div>
+              <h3
+                class="mt-5 font-serif text-2xl font-normal text-stone-900 transition-colors duration-300 group-hover:text-teal-950"
+              >
+                Digital &amp; Audio
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-teal-900/80"
+              >
+                E-book lending, curated vinyl listening stations, audiobook
+                archives, and high-resolution flatbed scanners.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. GALLERY SECTION (2x2 IMAGE GRID WITH ZOOM)                       -->
+      <section
+        id="gallery"
+        class="scroll-mt-24 border-t border-stone-200/80 py-20 lg:py-10"
+      >
+        <div class="mx-auto max-w-7xl px-6">
+          <div data-aos="fade-up" class="max-w-2xl">
+            <p
+              class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+            >
+              02 / Architectural Spaces
+            </p>
+            <h2
+              class="mt-3 font-serif text-4xl font-light tracking-tight text-stone-900 sm:text-5xl"
+            >
+              Rooms Built for Quiet Focus
+            </h2>
+          </div>
+
+          <div data-aos="fade-in" class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2">
+            <!-- Space 1 -->
+            <figure data-aos="fade-in" class="group">
+              <div class="overflow-hidden rounded-lg bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80"
+                  alt="Main Reading Room with oak tables and tall windows"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/900x675/44403c/faf9f6?text=Main+Reading+Room';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <figcaption class="mt-4 flex items-center justify-between gap-4">
+                <h3 class="font-serif text-xl font-normal text-stone-900">
+                  Main Reading Room
+                </h3>
+                <span
+                  class="rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs font-medium text-stone-600"
+                >
+                  Floor 2
+                </span>
+              </figcaption>
+            </figure>
+
+            <!-- Space 2 -->
+            <figure data-aos="fade-up" class="group">
+              <div class="overflow-hidden rounded-lg bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+                  alt="Quiet Study Pods with glass partitions"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/900x675/57534e/faf9f6?text=Quiet+Study+Pods';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <figcaption class="mt-4 flex items-center justify-between gap-4">
+                <h3 class="font-serif text-xl font-normal text-stone-900">
+                  Quiet Study Pods
+                </h3>
+                <span
+                  class="rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs font-medium text-stone-600"
+                >
+                  East Wing
+                </span>
+              </figcaption>
+            </figure>
+
+            <!-- Space 3 -->
+            <figure data-aos="fade-in" class="group">
+              <div class="overflow-hidden rounded-lg bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rare Books Archive shelving"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/900x675/292524/faf9f6?text=Rare+Books+Archive';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <figcaption class="mt-4 flex items-center justify-between gap-4">
+                <h3 class="font-serif text-xl font-normal text-stone-900">
+                  Rare Books Archive
+                </h3>
+                <span
+                  class="rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs font-medium text-stone-600"
+                >
+                  Floor 1
+                </span>
+              </figcaption>
+            </figure>
+
+            <!-- Space 4 -->
+            <figure data-aos="fade-up" class="group">
+              <div class="overflow-hidden rounded-lg bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80"
+                  alt="Courtyard and reading cafe"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/900x675/44403c/faf9f6?text=Courtyard+%26+Cafe';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <figcaption class="mt-4 flex items-center justify-between gap-4">
+                <h3 class="font-serif text-xl font-normal text-stone-900">
+                  Courtyard &amp; Caf&eacute;
+                </h3>
+                <span
+                  class="rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs font-medium text-stone-600"
+                >
+                  Ground Floor
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. VALUES SECTION (ASYMMETRICAL BENTO GRID LAYOUT)                  -->
+      <section class="border-t border-stone-200/80 py-20 lg:py-20">
+        <div class="mx-auto max-w-7xl px-6">
+          <div data-aos="fade-up" class="max-w-2xl">
+            <p
+              class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+            >
+              03 / Civic Principles
+            </p>
+            <h2
+              class="mt-3 font-serif text-4xl font-light tracking-tight text-stone-900 sm:text-5xl"
+            >
+              Why Greenwood Matters
+            </h2>
+          </div>
+
+          <div data-aos="fade-in" class="mt-12 grid grid-cols-1 gap-5 md:grid-cols-4">
+            <!-- Large Span Card: About Intro (Slate) -->
+            <div
+              class="flex flex-col justify-between rounded-2xl bg-slate-50 p-8 transition-colors duration-300 hover:bg-slate-100 md:col-span-2"
+            >
+              <span
+                class="font-mono text-xs uppercase tracking-widest text-slate-500"
+                >About Greenwood</span
+              >
+              <div class="mt-10">
+                <h3
+                  class="font-serif text-3xl font-light leading-snug text-stone-900"
+                >
+                  A public living room where curiosity never requires a
+                  purchase.
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-stone-600">
+                  Founded by neighborhood stewards, Greenwood preserves open
+                  access to knowledge, quiet architecture, and lifelong learning
+                  for every resident.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Card 1: Community (Emerald) -->
+            <div data-aos="fade-up"
+              class="flex flex-col justify-between rounded-2xl bg-emerald-50 p-7 transition-colors duration-300 hover:bg-emerald-100"
+            >
+              <span
+                class="font-mono text-xs uppercase tracking-widest text-emerald-700"
+                >Community</span
+              >
+              <div class="mt-10">
+                <h3 class="font-serif text-2xl font-normal text-stone-900">
+                  Neighborhood Commons
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-600">
+                  Book clubs, language exchanges, and intergenerational study
+                  groups every week.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Card 2: 40+ Years (Amber) -->
+            <div data-aos="fade-in"
+              class="flex flex-col justify-between rounded-2xl bg-amber-50 p-7 transition-colors duration-300 hover:bg-amber-100"
+            >
+              <span
+                class="font-mono text-xs uppercase tracking-widest text-amber-700"
+                >Heritage</span
+              >
+              <div class="mt-10">
+                <h3 class="font-serif text-2xl font-normal text-stone-900">
+                  40+ Years
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-600">
+                  Four decades of independent curation and architectural
+                  preservation in Portland.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Card 3: Events (Rose) -->
+            <div data-aos="fade-up"
+              class="flex flex-col justify-between rounded-2xl bg-rose-50 p-7 transition-colors duration-300 hover:bg-rose-100"
+            >
+              <span
+                class="font-mono text-xs uppercase tracking-widest text-rose-700"
+                >Events</span
+              >
+              <div class="mt-10">
+                <h3 class="font-serif text-2xl font-normal text-stone-900">
+                  Author Salons
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-600">
+                  Intimate evening readings, printmaking workshops, and chamber
+                  recitals.
+                </p>
+              </div>
+            </div>
+
+            <!-- Medium Span Card: Digital (Violet) -->
+            <div data-aos="fade-in"
+              class="flex flex-col justify-between rounded-2xl bg-violet-50 p-7 transition-colors duration-300 hover:bg-violet-100 md:col-span-2"
+            >
+              <span
+                class="font-mono text-xs uppercase tracking-widest text-violet-700"
+                >Digital</span
+              >
+              <div class="mt-10">
+                <h3 class="font-serif text-2xl font-normal text-stone-900">
+                  Seamless Digital Lending
+                </h3>
+                <p class="mt-2 max-w-md text-sm leading-relaxed text-stone-600">
+                  Borrow e-books, audiobooks, and academic journals from home
+                  with instant library card sync across all devices.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Card 5: Access (Zinc) -->
+            <div data-aos="fade-up"
+              class="flex flex-col justify-between rounded-2xl bg-zinc-50 p-7 transition-colors duration-300 hover:bg-zinc-100"
+            >
+              <span
+                class="font-mono text-xs uppercase tracking-widest text-zinc-600"
+                >Access</span
+              >
+              <div class="mt-10">
+                <h3 class="font-serif text-2xl font-normal text-stone-900">
+                  Open to All
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-600">
+                  Step-free entrances, large-print editions, and free assistive
+                  reading stations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. ABOUT SECTION (EDITORIAL NEWSPAPER TEXT COLUMNS)                 -->
+      <section data-aos="fade-up" class="border-t border-stone-200/80 py-20 lg:py-20">
+        <div class="mx-auto max-w-7xl px-6">
+          <p
+            class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+          >
+            04 / Our Story
+          </p>
+          <h2
+            class="mt-3 max-w-3xl font-serif text-4xl font-light leading-tight tracking-tight text-stone-900 sm:text-5xl"
+          >
+            Built on timber, daylight, and the quiet conviction that shared
+            books build stronger cities.
+          </h2>
+
+          <div data-aos="fade-in"
+            class="mt-12 columns-1 gap-10 space-y-6 text-base leading-relaxed text-stone-600 sm:columns-2"
+          >
+            <p>
+              When Greenwood Public Library opened its doors in the autumn of
+              1984, it began with a single room of donated paperbacks, twelve
+              oak tables, and a handwritten card catalog. Local architects,
+              teachers, and printers pooled their skills to restore a former
+              timber-frame conservatory into a civic haven bathed in northern
+              light.
+            </p>
+            <p>
+              Over the decades, our shelves have grown to hold more than twelve
+              thousand print volumes alongside rare regional archives and
+              digital collections. Yet our guiding philosophy has remained
+              unchanged: a great library should feel neither hurried nor
+              exclusive. Every detail—from acoustic cedar paneling to unhurried
+              reading lamps—is tuned for deep attention.
+            </p>
+            <p>
+              Today, Greenwood serves students preparing for exams, novelists
+              drafting their first chapters, parents discovering picture books
+              with toddlers, and retirees reading morning broadsheets in the
+              courtyard. Whether you visit for ten minutes or an entire Saturday
+              afternoon, there is always a quiet chair waiting for you.
+            </p>
+            <p>
+              Supported by civic grants and our community of Patron members, we
+              continue to expand our free lending programs, weekend workshops,
+              and archival preservation efforts so that the next forty years are
+              as welcoming as the first.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. MEMBERSHIP SECTION (IMAGE HEADER CARDS, 4-COLUMN GRID)           -->
+      <section data-aos="fade-up"
+        id="membership"
+        class="scroll-mt-24 border-t border-stone-200/80 py-20 lg:py-20"
+      >
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <!-- Column 1: Introductory Info Card -->
+            <div
+              class="flex flex-col justify-between rounded-2xl border border-stone-200/80 bg-stone-100/70 p-8"
+            >
+              <div>
+                <p
+                  class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+                >
+                  05 / Membership
+                </p>
+                <h2
+                  class="mt-3 font-serif text-3xl font-light leading-snug text-stone-900"
+                >
+                  Join the Library Community
+                </h2>
+                <p class="mt-4 text-sm leading-relaxed text-stone-600">
+                  Every resident is welcome to read on-site for free. Choose a
+                  membership card to unlock home borrowing, study pod
+                  reservations, and member workshops.
+                </p>
+              </div>
+              <p
+                class="mt-8 border-t border-stone-200 pt-5 text-xs text-stone-500"
+              >
+                No late fees on standard print loans. Cancel or switch tiers
+                anytime.
+              </p>
+            </div>
+
+            <!-- Column 2: Basic Card -->
+            <article data-aos="fade-in"
+              class="group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white transition-all duration-300 hover:shadow-sm"
+            >
+              <div class="h-44 overflow-hidden bg-stone-200">
+                <img
+                  src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
+                  alt="Stack of classic books for Basic membership"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x400/57534e/faf9f6?text=Basic+Tier';
+                  "
+                  class="h-full w-full object-cover brightness-95 transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <div data-aos="fade-up" class="flex flex-1 flex-col justify-between p-6">
+                <div>
+                  <h3 class="font-serif text-2xl font-normal text-stone-900">
+                    Basic
+                  </h3>
+                  <p class="mt-2 font-serif text-3xl font-light text-stone-900">
+                    Free
+                    <span class="font-sans text-xs text-stone-500"
+                      >/ forever</span
+                    >
+                  </p>
+                  <ul class="mt-5 space-y-2.5 text-sm text-stone-600">
+                    <li>&bull; Borrow up to 5 books at once</li>
+                    <li>&bull; Full access to all reading rooms</li>
+                    <li>&bull; High-speed library Wi-Fi</li>
+                    <li>&bull; E-book &amp; digital archive access</li>
+                  </ul>
+                </div>
+                <button data-aos="fade-up"
+                  type="button"
+                  onclick="
+                    showToast(
+                      'Basic Membership selected — pick up your card at the front desk.',
+                    )
+                  "
+                  class="mt-8 w-full rounded-full border border-stone-900 bg-transparent px-4 py-2.5 text-sm font-medium text-stone-900 transition-colors duration-300 hover:bg-stone-900 hover:text-stone-50"
+                >
+                  Get Basic Card
+                </button>
+              </div>
+            </article>
+
+            <!-- Column 3: Student Card (with Absolute "Popular" Badge) -->
+            <article data-aos="fade-in"
+              class="group relative flex flex-col overflow-hidden rounded-2xl border border-stone-900 bg-white transition-all duration-300 hover:shadow-md"
+            >
+              <span
+                class="absolute top-3 right-3 z-10 rounded-full bg-stone-900 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-stone-50"
+              >
+                Popular
+              </span>
+              <div class="h-44 overflow-hidden bg-stone-200">
+                <img
+                  src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80"
+                  alt="Student notebook and books on study desk"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x400/292524/faf9f6?text=Student+Tier';
+                  "
+                  class="h-full w-full object-cover brightness-95 transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-6">
+                <div>
+                  <h3 class="font-serif text-2xl font-normal text-stone-900">
+                    Student
+                  </h3>
+                  <p class="mt-2 font-serif text-3xl font-light text-stone-900">
+                    $5
+                    <span class="font-sans text-xs text-stone-500"
+                      >/ mo (Free w/ ID)</span
+                    >
+                  </p>
+                  <ul class="mt-5 space-y-2.5 text-sm text-stone-600">
+                    <li>&bull; Borrow up to 12 books at once</li>
+                    <li>&bull; Priority Quiet Study Pod booking</li>
+                    <li>&bull; Academic journal databases</li>
+                    <li>&bull; Free scanning &amp; printing credits</li>
+                  </ul>
+                </div>
+                <button
+                  type="button"
+                  onclick="
+                    showToast(
+                      'Student Membership selected — bring your student ID to activate.',
+                    )
+                  "
+                  class="mt-8 w-full rounded-full border border-stone-900 bg-stone-900 px-4 py-2.5 text-sm font-medium text-stone-50 transition-colors duration-300 hover:bg-transparent hover:text-stone-900"
+                >
+                  Join as Student
+                </button>
+              </div>
+            </article>
+
+            <!-- Column 4: Family Card -->
+            <article data-aos="fade-up"
+              class="group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white transition-all duration-300 hover:shadow-sm"
+            >
+              <div class="h-44 overflow-hidden bg-stone-200">
+                <img
+                  src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=80"
+                  alt="Warm family reading corner with open books"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x400/44403c/faf9f6?text=Family+Tier';
+                  "
+                  class="h-full w-full object-cover brightness-95 transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-6">
+                <div>
+                  <h3 class="font-serif text-2xl font-normal text-stone-900">
+                    Family
+                  </h3>
+                  <p class="mt-2 font-serif text-3xl font-light text-stone-900">
+                    $15
+                    <span class="font-sans text-xs text-stone-500"
+                      >/ month</span
+                    >
+                  </p>
+                  <ul class="mt-5 space-y-2.5 text-sm text-stone-600">
+                    <li>&bull; Up to 4 linked household cards</li>
+                    <li>&bull; 25 combined simultaneous loans</li>
+                    <li>&bull; Early RSVP for Children&rsquo;s workshops</li>
+                    <li>&bull; Quarterly rare archive tours</li>
+                  </ul>
+                </div>
+                <button
+                  type="button"
+                  onclick="
+                    showToast(
+                      'Family Membership selected — we look forward to welcoming your household.',
+                    )
+                  "
+                  class="mt-8 w-full rounded-full border border-stone-900 bg-transparent px-4 py-2.5 text-sm font-medium text-stone-900 transition-colors duration-300 hover:bg-stone-900 hover:text-stone-50"
+                >
+                  Start Family Plan
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. TESTIMONIAL SECTION (GRAYSCALE-TO-COLOR AVATAR)                  -->
+      <section data-aos="fade-up" class="border-t border-stone-200/80 py-20 lg:py-20">
+        <div data-aos="fade-in" class="mx-auto max-w-4xl px-6 text-center">
+          <p
+            class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+          >
+            06 / Reader Voices
+          </p>
+          <blockquote
+            class="mt-8 font-serif text-3xl font-light leading-snug tracking-tight text-stone-900 sm:text-4xl"
+          >
+            &ldquo;Greenwood is the only place in the city where time seems to
+            slow down. I wrote my entire first book at the north window table
+            overlooking the courtyard.&rdquo;
+          </blockquote>
+
+          <div 
+            class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=240&q=80"
+              alt="Portrait of Clara Lindholm"
+              onerror="
+                this.onerror = null;
+                this.src = 'https://placehold.co/120x120/44403c/faf9f6?text=CL';
+              "
+              class="h-14 w-14 rounded-full object-cover grayscale transition-all duration-500 hover:grayscale-0"
+            />
+            <div class="text-center sm:text-left">
+              <p class="text-sm font-medium text-stone-900">Clara Lindholm</p>
+              <p class="text-xs text-stone-500">
+                Essayist &amp; Greenwood Member since 2018
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CONTACT CALL-TO-ACTION (TINTED EMERALD BLOCK)                    -->
+      <section data-aos="fade-up" id="visit" class="scroll-mt-24 py-12 lg:py-20">
+        <div class="mx-auto max-w-7xl px-6">
+          <div
+            class="rounded-3xl border border-emerald-200/70 bg-emerald-50 px-8 py-14 sm:px-14 sm:py-20"
+          >
+            <div class="max-w-3xl">
+              <p
+                class="text-xs font-medium uppercase tracking-[0.2em] text-emerald-800"
+              >
+                Visit Greenwood
+              </p>
+              <h2
+                class="mt-4 font-serif text-4xl font-light leading-tight tracking-tight text-stone-900 sm:text-5xl"
+              >
+                420 Greenwood Avenue, Portland, OR
+              </h2>
+              <p
+                class="mt-6 text-sm leading-relaxed text-stone-700 sm:text-base"
+              >
+                <span class="font-medium text-stone-900">Opening Hours:</span>
+                Mon&ndash;Fri 08:30 &ndash; 20:00 &middot; Sat 09:00 &ndash;
+                18:00 &middot; Sun 11:00 &ndash; 17:00
+              </p>
+
+              <div data-aos="fade-up" class="mt-9 flex flex-wrap items-center gap-4">
+                <a
+                  href="https://maps.google.com/?q=420+Greenwood+Avenue+Portland+OR"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-full border border-stone-900 bg-stone-900 px-6 py-3 text-sm font-medium text-stone-50 transition-colors duration-300 hover:bg-transparent hover:text-stone-900"
+                >
+                  Get Directions
+                </a>
+                <a
+                  href="mailto:hello@greenwoodlibrary.org"
+                  class="rounded-full border border-emerald-900/30 bg-white/80 px-6 py-3 text-sm font-medium text-stone-900 transition-colors duration-300 hover:border-stone-900 hover:bg-white"
+                >
+                  hello@greenwoodlibrary.org
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. EVENTS SECTION (4-COLUMN BLOG STYLE GRID)                       -->
+      <section data-aos="fade-in"
+        id="events"
+        class="scroll-mt-24 border-t border-stone-200/80 py-20 lg:py-28"
+      >
+        <div data-aos="fade-up" class="mx-auto max-w-7xl px-6">
+          <div
+            class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
+          >
+            <div>
+              <p
+                class="text-xs font-medium uppercase tracking-[0.2em] text-stone-500"
+              >
+                07 / Calendar
+              </p>
+              <h2
+                class="mt-3 font-serif text-4xl font-light tracking-tight text-stone-900 sm:text-5xl"
+              >
+                Upcoming Events
+              </h2>
+            </div>
+            <p class="text-sm text-stone-500">
+              All gatherings are free and open to the public.
+            </p>
+          </div>
+
+          <div data-aos="fade-in"
+            class="mt-12 grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- Event 1 -->
+            <article
+              class="group cursor-pointer"
+              onclick="showToast('RSVP noted for The Architecture of Silence.')"
+            >
+              <div class="overflow-hidden rounded-xl bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+                  alt="Architectural lecture interior"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x450/44403c/faf9f6?text=Lecture';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <p
+                class="mt-4 font-mono text-xs uppercase tracking-wider text-stone-500"
+              >
+                Jan 14, 2027 &middot; 18:30
+              </p>
+              <h3
+                class="mt-1.5 font-serif text-xl font-normal text-stone-900 transition-colors duration-200 group-hover:text-emerald-800"
+              >
+                The Architecture of Silence
+              </h3>
+            </article>
+
+            <!-- Event 2 -->
+            <article data-aos="fade-in"
+              class="group cursor-pointer"
+              onclick="
+                showToast('RSVP noted for Japanese Stab-Binding Workshop.')
+              "
+            >
+              <div data-aos="fade-up" class="overflow-hidden rounded-xl bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+                  alt="Handcrafted bookbinding materials"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x450/57534e/faf9f6?text=Workshop';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <p
+                class="mt-4 font-mono text-xs uppercase tracking-wider text-stone-500"
+              >
+                Jan 23, 2027 &middot; 11:00
+              </p>
+              <h3
+                class="mt-1.5 font-serif text-xl font-normal text-stone-900 transition-colors duration-200 group-hover:text-emerald-800"
+              >
+                Japanese Stab-Binding Workshop
+              </h3>
+            </article>
+
+            <!-- Event 3 -->
+            <article data-aos="fade-in"
+              class="group cursor-pointer"
+              onclick="
+                showToast('RSVP noted for Winter Courtyard Poetry Night.')
+              "
+            >
+              <div class="overflow-hidden rounded-xl bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80"
+                  alt="Evening poetry reading books and warm light"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x450/292524/faf9f6?text=Poetry+Night';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <p
+                class="mt-4 font-mono text-xs uppercase tracking-wider text-stone-500"
+              >
+                Feb 03, 2027 &middot; 19:00
+              </p>
+              <h3
+                class="mt-1.5 font-serif text-xl font-normal text-stone-900 transition-colors duration-200 group-hover:text-emerald-800"
+              >
+                Winter Courtyard Poetry Night
+              </h3>
+            </article>
+
+            <!-- Event 4 -->
+            <article data-aos="fade-up"
+              class="group cursor-pointer"
+              onclick="
+                showToast('RSVP noted for Saturday Children\'s Storytime.')
+              "
+            >
+              <div class="overflow-hidden rounded-xl bg-stone-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                  alt="Children's storytime books"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/600x450/78716c/faf9f6?text=Storytime';
+                  "
+                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <p
+                class="mt-4 font-mono text-xs uppercase tracking-wider text-stone-500"
+              >
+                Feb 13, 2027 &middot; 10:30
+              </p>
+              <h3
+                class="mt-1.5 font-serif text-xl font-normal text-stone-900 transition-colors duration-200 group-hover:text-emerald-800"
+              >
+                Saturday Children&rsquo;s Storytime
+              </h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 11. FOOTER SECTION (MULTI-COLUMN)                                     -->
+    <footer
+      class="border-t border-stone-200 bg-stone-100/70 pt-16 pb-10 text-stone-600"
+    >
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Brand Column -->
+          <div>
+            <a
+              href="#"
+              class="font-serif text-2xl font-medium tracking-tight text-stone-900"
+            >
+              Greenwood
+            </a>
+            <p class="mt-3 text-sm leading-relaxed text-stone-600">
+              An independent public library dedicated to quiet architecture,
+              open knowledge, and neighborhood connection since 1984.
+            </p>
+            <!-- Social Media Icon Circles -->
+            <div class="mt-6 flex items-center gap-3">
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="flex h-9 w-9 items-center justify-center rounded-full border border-stone-300 text-stone-600 transition-colors duration-200 hover:border-stone-900 hover:bg-stone-900 hover:text-stone-50"
+              >
+                <svg
+                  class="h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  viewBox="0 0 24 24"
+                >
+                  <rect width="18" height="18" x="3" y="3" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+                </svg>
+              </a>
+              <a
+                href="#"
+                aria-label="X / Twitter"
+                class="flex h-9 w-9 items-center justify-center rounded-full border border-stone-300 text-stone-600 transition-colors duration-200 hover:border-stone-900 hover:bg-stone-900 hover:text-stone-50"
+              >
+                <svg
+                  class="h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M4 4l16 16M20 4L4 20"
+                  />
+                </svg>
+              </a>
+              <a
+                href="mailto:hello@greenwoodlibrary.org"
+                aria-label="Email"
+                class="flex h-9 w-9 items-center justify-center rounded-full border border-stone-300 text-stone-600 transition-colors duration-200 hover:border-stone-900 hover:bg-stone-900 hover:text-stone-50"
+              >
+                <svg
+                  class="h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  viewBox="0 0 24 24"
+                >
+                  <rect width="18" height="14" x="3" y="5" rx="2" />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M3 7l9 6 9-6"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Pages Column -->
+          <div>
+            <h3
+              class="text-xs font-medium uppercase tracking-widest text-stone-900"
+            >
+              Pages
+            </h3>
+            <ul class="mt-4 space-y-2.5 text-sm">
+              <li>
+                <a
+                  href="#sections"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Sections</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#gallery"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Gallery</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#membership"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Membership</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#events"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Events</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#visit"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Visit Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Sections Column -->
+          <div>
+            <h3
+              class="text-xs font-medium uppercase tracking-widest text-stone-900"
+            >
+              Sections
+            </h3>
+            <ul class="mt-4 space-y-2.5 text-sm">
+              <li>
+                <a
+                  href="#sections"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Fiction &amp; Literature</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#sections"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Children&rsquo;s Corner</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#sections"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Science &amp; Nature</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#sections"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >History &amp; Archives</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#sections"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                  >Art &amp; Architecture</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Details Column -->
+          <div>
+            <h3
+              class="text-xs font-medium uppercase tracking-widest text-stone-900"
+            >
+              Details
+            </h3>
+            <ul class="mt-4 space-y-2.5 text-sm">
+              <li>420 Greenwood Avenue</li>
+              <li>Portland, OR 97205</li>
+              <li class="pt-1">Mon&ndash;Fri: 08:30 &ndash; 20:00</li>
+              <li>
+                Sat: 09:00 &ndash; 18:00 &middot; Sun: 11:00 &ndash; 17:00
+              </li>
+              <li class="pt-1">
+                <a
+                  href="mailto:hello@greenwoodlibrary.org"
+                  class="transition-colors duration-200 hover:text-stone-950"
+                >
+                  hello@greenwoodlibrary.org
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Copyright & Legal Bar -->
+        <div
+          class="mt-14 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-8 text-xs text-stone-500 sm:flex-row"
+        >
+          <p>&copy; 2026 Greenwood Public Library. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <a
+              href="#"
+              class="transition-colors duration-200 hover:text-stone-900"
+              >Privacy</a
+            >
+            <a
+              href="#"
+              class="transition-colors duration-200 hover:text-stone-900"
+              >Terms</a
+            >
+            <a
+              href="#"
+              class="transition-colors duration-200 hover:text-stone-900"
+              >Accessibility</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Subtle Interactive Toast Notification (No alert/confirm) -->
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      class="pointer-events-none fixed bottom-6 right-6 z-50 translate-y-4 rounded-full bg-stone-900 px-5 py-3 text-xs font-medium text-stone-50 opacity-0 shadow-lg transition-all duration-300"
+    ></div>
+
+    <script>
+      let toastTimer;
+      function showToast(message) {
+        const toast = document.getElementById("toast");
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.remove("opacity-0", "translate-y-4");
+        toast.classList.add("opacity-100", "translate-y-0");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove("opacity-100", "translate-y-0");
+          toast.classList.add("opacity-0", "translate-y-4");
+        }, 3200);
+      }
+    </script>
+    <!-- JQurery -->
+
+    <script
+      src="https://code.jquery.com/jquery-4.1.0.js"
+      integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4="
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
